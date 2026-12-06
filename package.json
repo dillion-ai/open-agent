@@ -1,6 +1,6 @@
 {
   "name": "@dillion-ai/open-agent",
-  "version": "0.2.4",
+  "version": "0.3.0",
   "description": "Provider-agnostic agent SDK with sandboxed code execution",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -28,7 +28,7 @@
     "ai": ">=6.0.0"
   },
   "dependencies": {
-    "@daytona/sdk": "^0.207.1",
+    "@daytona/sdk": "~2.8.0",
     "zod": "^3.24.0"
   },
   "devDependencies": {
