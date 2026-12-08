@@ -24,6 +24,9 @@
     "dev": "tsup --watch",
     "prepublishOnly": "npm run build && npm run typecheck && npm test"
   },
+  "engines": {
+    "node": ">=22.15"
+  },
   "peerDependencies": {
     "ai": ">=6.0.0"
   },
