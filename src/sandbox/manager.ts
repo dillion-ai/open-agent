@@ -1,4 +1,7 @@
-import { Daytona, type Sandbox } from '@daytona/sdk';
+// Daytona 2.x keeps the 0.x client under /v0. Its public route, `new Daytona().v0`,
+// rejects `apiUrl`, so this uses the class it wraps. That name is private, so
+// package.json pins @daytona/sdk to ~2.8.0; recheck it before raising the pin.
+import { RootOnlyClientV0 as Daytona, type Sandbox } from '@daytona/sdk/v0';
 import type { SandboxConfig, GetSandbox } from '../types.js';
 
 export interface SandboxManager {

@@ -1,5 +1,5 @@
 export { createAgent } from './agent.js';
-export { Image } from '@daytona/sdk';
+export { Image } from '@daytona/sdk/v0';
 export type {
   OpenAgentConfig,
   SandboxConfig,
